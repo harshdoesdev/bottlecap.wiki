@@ -12,6 +12,8 @@ Following functions are exported by the `collision.js` module.
 
 ### Example
 ```javascript
+import { circleInCircle } from './bottlecap/collision.js';
+
 circleInCircle(0, 0, 50, 10, 10, 50); // returns true
 circleInCircle(0, 0, 50, 100, 100, 50); // returns false
 ```
@@ -26,6 +28,8 @@ circleInCircle(0, 0, 50, 100, 100, 50); // returns false
 
 ### Example
 ```javascript
+import { pointInCircle } from './bottlecap/collision.js';
+
 pointInCircle(20, 20, 10, 10, 50); // returns true
 pointInCircle(-190, -180, 10, 10, 50); // returns false
 ```
@@ -44,6 +48,8 @@ pointInCircle(-190, -180, 10, 10, 50); // returns false
 
 ### Example
 ```javascript
+import { rectInRect } from './bottlecap/collision.js';
+
 rectInRect(0, 0, 100, 100, 50, 0, 100, 100); // true
 rectInRect(-500, 0, 100, 100, 50, 0, 100, 100); // false
 ```
@@ -60,6 +66,8 @@ rectInRect(-500, 0, 100, 100, 50, 0, 100, 100); // false
 
 ### Example
 ```javascript
+import { pointInRect } from './bottlecap/collision.js';
+
 pointInRect(0, 0, 100, 100, 50, 0, 100, 100); // true
 pointInRect(-500, 0, 100, 100, 50, 0, 100, 100); // false
 ```
@@ -77,6 +85,8 @@ pointInRect(-500, 0, 100, 100, 50, 0, 100, 100); // false
 
 ### Example
 ```javascript
+import { circleInRect } from './bottlecap/collision.js';
+
 circleInRect(0, 0, 50, 0, 0, 100, 100); // returns true
 circleInRect(0, 0, 50, 300, 200, 100, 100); // returns false
 ```

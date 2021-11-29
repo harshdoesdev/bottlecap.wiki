@@ -3,7 +3,7 @@ We have decided to use Native Javascript modules, which are supported by most mo
 
 You can simply download the [latest release](https://github.com/harshsinghdev/bottlecap/releases/tag/0.0.1) and extract it in your working folder and you are all set to build a game using bottlecap.js
 
-### Basic Game Structure
+## Basic Game Structure
 You can use the Base Game class offered by bottlecap to give your game a structure. The Base Game class just offers a simple animation loop and some event hooks like `init`, `update` and `render`.
 
 **Example**

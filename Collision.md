@@ -2,6 +2,8 @@ Following functions are exported by the `collision.js` module.
 
 ## circleInCircle
 
+![Circle In Circle Collision](https://github.com/harshsinghdev/bottlecap/raw/gh-pages/images/circle-to-circle-collision.png)
+
 **Params**
 - x1 - center of first circle
 - y1 - center of first circle
@@ -17,7 +19,10 @@ import { circleInCircle } from './bottlecap/collision.js';
 circleInCircle(0, 0, 50, 10, 10, 50); // returns true
 circleInCircle(0, 0, 50, 100, 100, 50); // returns false
 ```
+
 ## pointInCircle
+
+![Point In Circle](https://github.com/harshsinghdev/bottlecap/raw/gh-pages/images/circle-to-point-collision.png)
 
 **Params**
 - x1 - point's x coord
@@ -35,6 +40,8 @@ pointInCircle(-190, -180, 10, 10, 50); // returns false
 ```
 
 ## rectInRect
+
+![Rect In Rect](https://github.com/harshsinghdev/bottlecap/raw/gh-pages/rect-in-rect.png)
 
 **Params**
 - x1 - left of rect1
@@ -56,6 +63,8 @@ rectInRect(-500, 0, 100, 100, 50, 0, 100, 100); // false
 
 ## pointInRect
 
+![Point In Rect](https://github.com/harshsinghdev/bottlecap/raw/gh-pages/point-in-rect.png)
+
 **Params**
 - x - point's x coord
 - y - point's y coord
@@ -73,6 +82,8 @@ pointInRect(-500, 0, 100, 100, 50, 0, 100, 100); // false
 ```
 
 ## circleInRect
+
+![Circle In Rect Collision](https://github.com/harshsinghdev/bottlecap/raw/gh-pages/circle-in-rect.png)
 
 **Params**
 - cx - center of circle

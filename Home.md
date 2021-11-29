@@ -1,3 +1,5 @@
 Welcome to the bottlecap wiki!
 
-You can begin from [🚀 Getting Started](https://github.com/harshsinghdev/bottlecap/wiki/Getting-Started)
+Begin your journey from [🚀 Getting Started](https://github.com/harshsinghdev/bottlecap/wiki/Getting-Started) page
+
+Try out a [🎮 Live Demo](https://replit.com/@harshsinghdev/bottlecap-example1) on Replit

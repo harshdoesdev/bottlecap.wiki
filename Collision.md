@@ -1,3 +1,5 @@
+Following functions are exported by the `collision.js` module.
+
 ## circleInCircle
 
 **Params**

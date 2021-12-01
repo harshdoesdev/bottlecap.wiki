@@ -13,7 +13,7 @@ player.pos.y += direction.y * SPEED * dt;
 Checks if a key is down
 ### Example
 ```javascript
-import { keyDown } from './bottlecap/keyboard.js';
+import { keyDown, KEYS } from './bottlecap/keyboard.js';
 
 if(keyDown(KEYS.SPACEBAR)) {
   player.jump();

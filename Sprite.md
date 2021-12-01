@@ -68,4 +68,5 @@ playerSprite.update(dt);
 // -- in render function
 playerSprite.render();
 ```
+**Result**
 ![Screenshot](https://github.com/harshsinghdev/bottlecap/raw/gh-pages/Screenshot_2021-11-29_20-07-23.png)

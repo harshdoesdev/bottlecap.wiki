@@ -1,5 +1,20 @@
 This module provides 3 functions `loadImage`, `loadSound` and `loadJSON` which can be used for loading images, sounds and json files asynchronously. They return a Promise which is resolved once the asset has been loaded, else rejects.
 
+## Loader
+A Basic, Reusable Asset Loader
+### Example
+```javascript
+import Loader from './bottlecap/loader.js';
+
+const loader = new Loader();
+
+loader
+  .addImage('spritesheet', './res/spritesheet.png')
+  .addSound('bgm', './res/bgm.mp3')
+  .addJSON('data', './res/data.json')
+  .load(onComplete, onError);
+```
+
 ## loadImage
 
 **Params**

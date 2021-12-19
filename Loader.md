@@ -13,6 +13,17 @@ loader
   .addSound('bgm', './res/bgm.mp3')
   .addJSON('data', './res/data.json')
   .load(onComplete, onError);
+
+// render function
+render() {
+ if(loader.loading) {
+   drawLoadingScreen();
+   return;
+ }
+
+ // do stuff
+}
+
 ```
 
 ## loadImage

@@ -14,6 +14,14 @@ loader
   .addJSON('data', './res/data.json')
   .load(onComplete, onError);
 
+const onComplete = loadedAssets => {
+ // pass loaded assets to asset manager
+};
+
+const onError = e => {
+  // handle error
+};
+
 // render function
 render() {
  if(loader.loading) {

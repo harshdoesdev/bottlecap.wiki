@@ -9,9 +9,7 @@ Camera is a simple implementation of a 2D Game Camera using the Canvas API.
 
 ## Example
 ```javascript
-import Camera from './bottlecap/camera.js';
-
-const camera = new Camera(ctx);
+const camera = new Bottlecap.Camera(ctx);
 
 // -- following code goes in update()
 

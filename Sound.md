@@ -1,4 +1,4 @@
-## playSound()
+## play()
 
 **Params**
 - gainNode
@@ -8,7 +8,7 @@
 
 ### Example
 ```javascript
-playSound(soundMixer, assets.sound.bgm, 0, true);
+Bottlecap.Sound.play(soundMixer, assets.sound.bgm, 0, true);
 ```
 
 ## setVolume()
@@ -19,10 +19,10 @@ playSound(soundMixer, assets.sound.bgm, 0, true);
 
 ### Example
 ```javascript
-setVolume(soundMixer, .5);
+Bottlecap.Sound.setVolume(soundMixer, .5);
 ```
 
-## stopSound()
+## stop()
 
 **Params**
 - source - sound
@@ -30,6 +30,6 @@ setVolume(soundMixer, .5);
 
 ### Example
 ```javascript
-const source = playSound(soundMixer, assets.sound.bgm, 0, true);
-stopSound(source);
+const source = Bottlecap.Sound.play(soundMixer, assets.sound.bgm, 0, true);
+Sound.stop(source);
 ```

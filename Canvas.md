@@ -9,5 +9,5 @@ Currently the canvas.js module exports a single function called `createCanvas`
 
 ### Example
 ```javascript
-const canvas = createCanvas(500, 500, 'black');
+const canvas = Bottlecap.createCanvas(500, 500, 'black');
 ```

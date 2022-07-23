@@ -31,5 +31,5 @@ Bottlecap.Sound.setVolume(soundMixer, .5);
 ### Example
 ```javascript
 const source = Bottlecap.Sound.play(soundMixer, assets.sound.bgm, 0, true);
-Sound.stop(source);
+Bottlecap.Sound.stop(source);
 ```

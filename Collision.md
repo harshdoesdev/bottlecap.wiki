@@ -14,8 +14,8 @@ Following functions are exported by the `collision.js` module.
 
 ### Example
 ```javascript
-Bottlecap.circleInCircle(0, 0, 50, 10, 10, 50); // returns true
-Bottlecap.circleInCircle(0, 0, 50, 100, 100, 50); // returns false
+Bottlecap.Collision.circleInCircle(0, 0, 50, 10, 10, 50); // returns true
+Bottlecap.Collision.circleInCircle(0, 0, 50, 100, 100, 50); // returns false
 ```
 
 ## pointInCircle
@@ -31,8 +31,8 @@ Bottlecap.circleInCircle(0, 0, 50, 100, 100, 50); // returns false
 
 ### Example
 ```javascript
-Bottlecap.pointInCircle(20, 20, 10, 10, 50); // returns true
-Bottlecap.pointInCircle(-190, -180, 10, 10, 50); // returns false
+Bottlecap.Collision.pointInCircle(20, 20, 10, 10, 50); // returns true
+Bottlecap.Collision.pointInCircle(-190, -180, 10, 10, 50); // returns false
 ```
 
 ## rectInRect
@@ -51,8 +51,8 @@ Bottlecap.pointInCircle(-190, -180, 10, 10, 50); // returns false
 
 ### Example
 ```javascript
-Bottlecap.rectInRect(0, 0, 100, 100, 50, 0, 100, 100); // true
-Bottlecap.rectInRect(-500, 0, 100, 100, 50, 0, 100, 100); // false
+Bottlecap.Collision.rectInRect(0, 0, 100, 100, 50, 0, 100, 100); // true
+Bottlecap.Collision.rectInRect(-500, 0, 100, 100, 50, 0, 100, 100); // false
 ```
 
 ## pointInRect
@@ -69,8 +69,8 @@ Bottlecap.rectInRect(-500, 0, 100, 100, 50, 0, 100, 100); // false
 
 ### Example
 ```javascript
-Bottlecap.pointInRect(0, 0, 100, 100, 50, 0, 100, 100); // true
-Bottlecap.pointInRect(-500, 0, 100, 100, 50, 0, 100, 100); // false
+Bottlecap.Collision.pointInRect(0, 0, 100, 100, 50, 0, 100, 100); // true
+Bottlecap.Collision.pointInRect(-500, 0, 100, 100, 50, 0, 100, 100); // false
 ```
 
 ## circleInRect
@@ -88,6 +88,6 @@ Bottlecap.pointInRect(-500, 0, 100, 100, 50, 0, 100, 100); // false
 
 ### Example
 ```javascript
-Bottlecap.circleInRect(0, 0, 50, 0, 0, 100, 100); // returns true
-Bottlecap.circleInRect(0, 0, 50, 300, 200, 100, 100); // returns false
+Bottlecap.Collision.circleInRect(0, 0, 50, 0, 0, 100, 100); // returns true
+Bottlecap.Collision.circleInRect(0, 0, 50, 300, 200, 100, 100); // returns false
 ```

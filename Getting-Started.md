@@ -8,7 +8,7 @@ You can use the Base Game class offered by bottlecap to give your game a structu
 
 **Example**
 ```javascript
-import Bottlecap from 'bottlecap';
+import * as Bottlecap from 'https://unpkg.com/bottlecap@latest';
 
 export default class MyGame extends Bottlecap.Game {
 

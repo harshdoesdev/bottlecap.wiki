@@ -8,9 +8,9 @@ You can use the Base Game class offered by bottlecap to give your game a structu
 
 **Example**
 ```javascript
-import Game from './bottlecap/game.js';
+import Bottlecap from 'bottlecap';
 
-export default class MyGame extends Game {
+export default class MyGame extends Bottlecap.Game {
 
   init() {
     // it will be called for initializing the game state and preloading loading assets

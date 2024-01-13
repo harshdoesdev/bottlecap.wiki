@@ -1,14 +1,14 @@
 ## play()
 
 **Params**
-- gainNode
 - arrayBuffer - sound to play
 - time {number} - time to skip and play from
 - loop {boolean} - loop the sound
+- gainNode
 
 ### Example
 ```javascript
-Bottlecap.Sound.play(soundMixer, assets.sound.bgm, 0, true);
+Bottlecap.Sound.play(assets.sound.bgm, 0, true, soundMixer);
 ```
 
 ## setVolume()
@@ -19,7 +19,7 @@ Bottlecap.Sound.play(soundMixer, assets.sound.bgm, 0, true);
 
 ### Example
 ```javascript
-Bottlecap.Sound.setVolume(soundMixer, .5);
+Bottlecap.Sound.setVolume(.5, soundMixer);
 ```
 
 ## stop()
@@ -30,6 +30,6 @@ Bottlecap.Sound.setVolume(soundMixer, .5);
 
 ### Example
 ```javascript
-const source = Bottlecap.Sound.play(soundMixer, assets.sound.bgm, 0, true);
+const source = Bottlecap.Sound.play(assets.sound.bgm, 0, true, soundMixer);
 Bottlecap.Sound.stop(source);
 ```
